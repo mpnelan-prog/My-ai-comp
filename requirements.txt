@@ -1,0 +1,7 @@
+
+streamlit
+pandas
+folium
+streamlit-folium
+plotly
+google-generativeai

@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MedTrack Pro",
+  "description": "A comprehensive monitoring system for medical representatives to track territories, calculate mileage, and log doctor/pharmacy visits with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
